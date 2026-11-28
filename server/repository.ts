@@ -7,7 +7,7 @@ import type {
   QuoteStatus,
   ReferenceProduct,
   SiteContactSettings,
-} from '../src/types/baglongfan';
+} from '../src/types/baglongfan.js';
 
 export interface CustomCatalogPdfMeta {
   storedName: string;
@@ -45,7 +45,7 @@ import {
   type CreateQuotePayload,
   type CreateQuoteReplyPayload,
   type ProductUpsertPayload,
-} from './db';
+} from './db.js';
 import {
   addQuoteReplySupabase,
   createContactInquirySupabase,
@@ -71,7 +71,7 @@ import {
   updateProductSupabase,
   updateQuoteStatusSupabase,
   uploadStorageObjectSupabase,
-} from './supabaseClient';
+} from './supabaseClient.js';
 
 const SUPABASE_RETRY_COOLDOWN_MS = 15_000;
 let supabaseRetryAfter = 0;

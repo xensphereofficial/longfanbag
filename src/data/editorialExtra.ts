@@ -1,5 +1,5 @@
-import type { LanguageCode } from '../types/baglongfan';
-import type { DestinationMarket, SourcingGuide } from './editorial';
+import type { LanguageCode } from '../types/baglongfan.js';
+import type { DestinationMarket, SourcingGuide } from './editorial.js';
 
 export function buildExtraLocalizedMarkets(
   base: DestinationMarket[]

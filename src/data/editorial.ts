@@ -1,10 +1,10 @@
-import type { LanguageCode } from '../types/baglongfan';
+import type { LanguageCode } from '../types/baglongfan.js';
 import {
   EDITORIAL_MATERIAL_LIBRARY,
   EDITORIAL_PATTERN_ATELIER,
   EDITORIAL_QC_INSPECTION,
-} from './catalog';
-import { buildExtraLocalizedGuides, buildExtraLocalizedMarkets } from './editorialExtra';
+} from './catalog.js';
+import { buildExtraLocalizedGuides, buildExtraLocalizedMarkets } from './editorialExtra.js';
 
 export interface DestinationMarket {
   id: string;

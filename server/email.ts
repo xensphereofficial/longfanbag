@@ -1,5 +1,5 @@
 import nodemailer from 'nodemailer';
-import { repo } from './repository';
+import { repo } from './repository.js';
 
 export interface OutgoingEmailAttachment {
   filename: string;

@@ -1,4 +1,4 @@
-import type { ProductColorSwatch, ReferenceProduct } from '../types/baglongfan';
+import type { ProductColorSwatch, ReferenceProduct } from '../types/baglongfan.js';
 
 export const HERO_PANORAMIC_IMAGE =
   '/src/assets/images/hero_travertine_bags_panoramic_1795420958163.jpg';

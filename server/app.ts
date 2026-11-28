@@ -2,14 +2,14 @@ import path from 'path';
 import crypto from 'crypto';
 import express, { type Express, type NextFunction, type Request, type Response } from 'express';
 import multer from 'multer';
-import { SOURCING_GUIDES } from '../src/data/editorial';
+import { SOURCING_GUIDES } from '../src/data/editorial.js';
 import type {
   LanguageCode,
   ProductColorSwatch,
   QuoteLineItem,
   QuoteType,
-} from '../src/types/baglongfan';
-import { validateProductPayload } from '../src/utils/productLogic';
+} from '../src/types/baglongfan.js';
+import { validateProductPayload } from '../src/utils/productLogic.js';
 import {
   calculateQuoteTotals,
   formatOwnerQuoteReplyForWhatsApp,
@@ -17,18 +17,18 @@ import {
   normalizeQuoteStatus,
   validateContactInput,
   validateQuoteInput,
-} from '../src/utils/quoteLogic';
-import { sanitizeSiteSettings } from '../src/utils/siteSettings';
+} from '../src/utils/quoteLogic.js';
+import { sanitizeSiteSettings } from '../src/utils/siteSettings.js';
 import {
   hashPassword,
   signAdminToken,
   verifyAdminToken,
   verifyEnvPasscode,
   verifyPasswordHash,
-} from './auth';
-import { DEFAULT_OWNER_EMAIL, dispatchEmailNotification, isSmtpConfigured } from './email';
-import { streamReferenceCatalogPdf } from './pdfCatalog';
-import { repo } from './repository';
+} from './auth.js';
+import { DEFAULT_OWNER_EMAIL, dispatchEmailNotification, isSmtpConfigured } from './email.js';
+import { streamReferenceCatalogPdf } from './pdfCatalog.js';
+import { repo } from './repository.js';
 import {
   applySecurityHeaders,
   createRateLimiter,
@@ -36,7 +36,7 @@ import {
   detectSafePdfBuffer,
   detectSafeQuoteFileBuffer,
   getContentTypeForMediaExt,
-} from './security';
+} from './security.js';
 
 function escapeHtml(value: string): string {
   return value

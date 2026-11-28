@@ -2,8 +2,8 @@ import fs from 'fs';
 import path from 'path';
 import type { Response } from 'express';
 import PDFDocument from 'pdfkit';
-import { REFERENCE_PRODUCTS } from '../src/data/catalog';
-import type { ReferenceProduct } from '../src/types/baglongfan';
+import { REFERENCE_PRODUCTS } from '../src/data/catalog.js';
+import type { ReferenceProduct } from '../src/types/baglongfan.js';
 
 function resolveLocalImagePath(imageUrl: string): string | null {
   if (!imageUrl) return null;

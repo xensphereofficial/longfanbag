@@ -1,4 +1,4 @@
-import type { LanguageCode, ReferenceProduct, SiteContactSettings } from '../types/baglongfan';
+import type { LanguageCode, ReferenceProduct, SiteContactSettings } from '../types/baglongfan.js';
 
 export const DEFAULT_WHATSAPP_FALLBACK = '+8619576715473';
 export const ALL_LANGUAGE_CODES: LanguageCode[] = [

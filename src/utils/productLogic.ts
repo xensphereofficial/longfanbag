@@ -3,7 +3,7 @@ import type {
   ProductCategoryGroup,
   ProductColorSwatch,
   StockStatus,
-} from '../types/baglongfan';
+} from '../types/baglongfan.js';
 
 export const DEFAULT_CNY_EXCHANGE_RATE = 7.25;
 

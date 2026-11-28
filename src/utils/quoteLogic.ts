@@ -1,4 +1,4 @@
-import type { QuoteLineItem, QuoteStatus } from '../types/baglongfan';
+import type { QuoteLineItem, QuoteStatus } from '../types/baglongfan.js';
 
 export const VALID_QUOTE_STATUSES: QuoteStatus[] = [
   'New',

@@ -13,15 +13,15 @@ import type {
   QuoteType,
   ReferenceProduct,
   SiteContactSettings,
-} from '../src/types/baglongfan';
-import { REFERENCE_PRODUCTS } from '../src/data/catalog';
-import { DEFAULT_SITE_SETTINGS } from '../src/utils/siteSettings';
+} from '../src/types/baglongfan.js';
+import { REFERENCE_PRODUCTS } from '../src/data/catalog.js';
+import { DEFAULT_SITE_SETTINGS } from '../src/utils/siteSettings.js';
 import type {
   CreateContactPayload,
   CreateQuotePayload,
   CreateQuoteReplyPayload,
   ProductUpsertPayload,
-} from './db';
+} from './db.js';
 
 let cachedClient: SupabaseClient | null = null;
 let supabaseProductsSeedChecked = false;

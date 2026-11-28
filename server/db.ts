@@ -1,8 +1,10 @@
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
-import Database from 'better-sqlite3';
-import { REFERENCE_PRODUCTS } from '../src/data/catalog';
+import { createRequire } from 'module';
+import { pathToFileURL } from 'url';
+import type Database from 'better-sqlite3';
+import { REFERENCE_PRODUCTS } from '../src/data/catalog.js';
 import type {
   ContactInquiryRecord,
   EmailLogRecord,
@@ -16,8 +18,8 @@ import type {
   QuoteType,
   ReferenceProduct,
   SiteContactSettings,
-} from '../src/types/baglongfan';
-import { DEFAULT_SITE_SETTINGS } from '../src/utils/siteSettings';
+} from '../src/types/baglongfan.js';
+import { DEFAULT_SITE_SETTINGS } from '../src/utils/siteSettings.js';
 
 const DATA_DIR =
   process.env.VERCEL === '1'
@@ -35,11 +37,23 @@ function ensureDirs(): void {
   fs.mkdirSync(MEDIA_DIR, { recursive: true });
 }
 
+function getSqliteConstructor(): typeof Database {
+  const baseUrl =
+    typeof import.meta !== 'undefined' && import.meta.url
+      ? import.meta.url
+      : typeof __filename !== 'undefined'
+        ? pathToFileURL(__filename).href
+        : pathToFileURL(path.resolve(process.cwd(), 'package.json')).href;
+  const req = createRequire(baseUrl);
+  return req('better-sqlite3') as typeof Database;
+}
+
 export function getDb(): Database.Database {
   if (dbInstance) return dbInstance;
   ensureDirs();
 
-  const db = new Database(DB_PATH);
+  const BetterSqlite3 = getSqliteConstructor();
+  const db = new BetterSqlite3(DB_PATH);
   db.pragma('journal_mode = WAL');
   db.pragma('foreign_keys = ON');
 
