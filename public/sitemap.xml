@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://baglongfan.com/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/hero_travertine_bags_panoramic_1795420958163.jpg</image:loc>
+      <image:title>Baglongfan Wholesale Bags from Guangzhou, China</image:title>
+      <image:caption>Curated wholesale backpacks, totes, and duffels sourced from China for global B2B buyers</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Core Storefront Pages -->
+  <url>
+    <loc>https://baglongfan.com/products</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/why-us</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/process</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/resources</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/faq</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/contact</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/quote?mode=custom</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/quote?mode=upload</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- China Sourcing Guides &amp; Playbooks -->
+  <url>
+    <loc>https://baglongfan.com/resources/custom-backpack-sourcing-guide</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/editorial_pattern_atelier_1795419348527.jpg</image:loc>
+      <image:title>How to Turn Inspiration Photos into a Production-Ready Custom Bag Quote</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/resources/bag-fabrics-and-hardware-guide</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/editorial_material_library_1795419348694.jpg</image:loc>
+      <image:title>Choosing Bag Fabrics &amp; Hardware: 600D Oxford, Matte Nylon, Canvas &amp; RPET Compared</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/resources/wholesale-bag-qc-and-export-checklist</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/editorial_qc_inspection_1795419348554.jpg</image:loc>
+      <image:title>Pre-Shipment Bag Inspection &amp; Export Freight Planning Checklist</image:title>
+    </image:image>
+  </url>
+
+  <!-- Reference Catalog Models -->
+  <url>
+    <loc>https://baglongfan.com/products/BLF-01</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_drawstring_backpack_1795417565775.jpg</image:loc>
+      <image:title>BLF-01 Drawstring Backpack — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-02</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_triangle_tote_pouch_1795417566289.jpg</image:loc>
+      <image:title>BLF-02 Triangle Tote Bag with Pouch — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-03</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_mini_backpack_1795417565935.jpg</image:loc>
+      <image:title>BLF-03 Mini Backpack — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-04</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_travel_backpack_1795417566127.jpg</image:loc>
+      <image:title>BLF-04 Travel Backpack — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-05</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_front_zip_backpack_1795417566063.jpg</image:loc>
+      <image:title>BLF-05 Front-Zip Backpack — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-06</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_buckle_backpack_1795417565996.jpg</image:loc>
+      <image:title>BLF-06 Buckle Backpack — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-07</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_rolltop_commuter_pack_1795424900277.jpg</image:loc>
+      <image:title>BLF-07 Roll-Top Commuter Backpack — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-08</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_ergonomic_school_pack_1795424900414.jpg</image:loc>
+      <image:title>BLF-08 Ergonomic School Backpack — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-09</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_cabin_weekender_duffel_1795424900517.jpg</image:loc>
+      <image:title>BLF-09 Cabin Weekender Duffel — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-10</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_convertible_laptop_pack_1795424900724.jpg</image:loc>
+      <image:title>BLF-10 Convertible Laptop Pack — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-11</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_slim_laptop_backpack_1795424900864.jpg</image:loc>
+      <image:title>BLF-11 Slim Laptop Backpack — Wholesale from China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://baglongfan.com/products/BLF-12</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://baglongfan.com/src/assets/images/bag_school_campus_backpack_1795424901186.jpg</image:loc>
+      <image:title>BLF-12 Campus Multi-Pocket Backpack — Wholesale from China</image:title>
+    </image:image>
+  </url>
+
+</urlset>

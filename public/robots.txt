@@ -1,0 +1,24 @@
+# Baglongfan — Global B2B Wholesale Bag Sourcing Partner (Guangzhou, China)
+# https://baglongfan.com
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /api/admin/
+
+# Allow search engines to index all public pages and media
+Allow: /products
+Allow: /products/
+Allow: /why-us
+Allow: /process
+Allow: /resources
+Allow: /resources/
+Allow: /faq
+Allow: /contact
+Allow: /quote
+Allow: /src/assets/images/
+Allow: /assets/
+
+# Sitemap
+Sitemap: https://baglongfan.com/sitemap.xml

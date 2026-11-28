@@ -1,0 +1,6 @@
+{
+  "name": "Baglongfan — Global B2B Bag Sourcing Partner",
+  "description": "China-based B2B wholesale bag sourcing platform for custom backpacks, totes, OEM/ODM development, and detailed wholesale quote requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

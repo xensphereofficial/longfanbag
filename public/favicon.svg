@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#FFFFFF"/>
+  <!-- Top Backpack Carry Loop -->
+  <path d="M24 14C24 9.58 27.58 6 32 6C36.42 6 40 9.58 40 14" stroke="#303C2B" stroke-width="4.2" stroke-linecap="round"/>
+  <!-- Outer Backpack Silhouette -->
+  <rect x="12" y="14" width="40" height="44" rx="11" fill="#303C2B"/>
+  <!-- Inner Dark Contrast Pocket Base -->
+  <path d="M16 40H48V47C48 51.42 44.42 55 40 55H24C19.58 55 16 51.42 16 47V40Z" fill="#111111"/>
+  <!-- Monogram L (left compartment) -->
+  <path d="M21 22V35H29" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Monogram B (right compartment) -->
+  <path d="M34 22V35H41C43.2 35 44.5 33.7 44.5 31.8C44.5 30 43.3 28.7 41.2 28.5C43 28.2 44 27 44 25.3C44 23.3 42.6 22 40.3 22H34Z" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 28.5H41" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Front Zipper Accent -->
+  <line x1="22" y1="47.5" x2="42" y2="47.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="38" cy="47.5" r="2.2" fill="#303C2B" stroke="#FFFFFF" stroke-width="1.5"/>
+</svg>
